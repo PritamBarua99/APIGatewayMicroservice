@@ -81,5 +81,8 @@ Notes:
 ## Swagger
 Each service exposes Swagger UI in Development environment. Run the service and open `http://<host>:<port>/swagger`.
 
-##Contact Me
+## Screenshot
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/035928e5-8b78-41e8-bf99-d02e6bd58306" />
+
+## Contact Me
 Impressed :) Reach out to me on my email: pritambarua99@gmail.com
